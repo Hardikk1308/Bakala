@@ -1,0 +1,22 @@
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+
+# Android
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+
+# IDE
+.idea/
+.vscode/
